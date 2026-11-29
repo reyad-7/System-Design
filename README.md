@@ -8,10 +8,10 @@
 ## Repo Structure
 
 ```
-├── system_design_caleb_course/    # Playlist 1 — Videos 01–08
-├── system-design-basics/          # Playlist 2 — beginner course (photo-app example)
-├── seperate_concepts_I_face/      # Standalone concepts, not tied to a video
-└── README.md                      # You are here
+├── system_design_caleb_course/       # Playlist 1 — Videos 01–08
+├── system-design-interview-prep/     # Playlist 2 — basics + interview problems
+├── seperate_concepts_I_face/         # Standalone concepts, not tied to a video
+└── README.md                         # You are here
 ```
 
 ---
@@ -35,15 +35,17 @@ All notes in this section are based on this playlist — highly recommended to w
 
 ---
 
-## Playlist 2 — System Design Basics
+## Playlist 2 — System Design Interview Prep
 
-Beginner course that designs one photo-sharing app step by step. Each component is added only when the app needs it.
+Beginner course: system design basics through one photo-sharing app, then a 6-step interview framework applied to real problems.
 
 [🔗 Watch the Video](https://youtu.be/SE2KF-vxvS0)
 
 | # | Title | Key Topics | File |
 |---|---|---|---|
-| 01 | System Design Basics (Photo App) | HLD vs LLD, Functional vs Non-Functional Requirements, Monolith vs Microservices, Vertical vs Horizontal Scaling, DNS & HTTPS, Load Balancer, Stateless Servers, SQL vs NoSQL, Indexing, Caching, Replication, Sharding | [notes](./system-design-basics/README.md) |
+| 01 | System Design Basics (Photo App) | HLD vs LLD, Functional vs Non-Functional Requirements, Monolith vs Microservices, Vertical vs Horizontal Scaling, DNS & HTTPS, Load Balancer, Stateless Servers, SQL vs NoSQL, Indexing, Caching, Replication, Sharding | [notes](./system-design-interview-prep/01-system-design-basics.md) |
+| 02 | URL Shortener | Counter + Base62, Hashing, Hot Keys, Caching, 301 vs 302 Redirects | *coming soon* |
+| 03 | Rate Limiter | Token Bucket, Sliding Window, Redis Atomic Scripts, Fail Open vs Fail Closed | *coming soon* |
 
 ---
 
