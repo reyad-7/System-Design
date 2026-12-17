@@ -2,7 +2,7 @@
 
 > Problem: *"Design a rate limiter."*
 
-[🔗 Watch the Video](https://youtu.be/oz5c88cO5P8?t=2608)
+>[🔗 Watch the Video](https://youtu.be/oz5c88cO5P8?t=2608)
 ---
 
 ## Table of Contents
